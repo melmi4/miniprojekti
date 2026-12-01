@@ -1,4 +1,4 @@
-# miniprojekti
+# Miniprojekti
 Debian-palvelimen kovennus ansiblella
 
 
