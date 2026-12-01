@@ -3,3 +3,4 @@
   roles:
     - firewall
     - fail2ban
+    - autoupdates
