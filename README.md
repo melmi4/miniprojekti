@@ -1,15 +1,15 @@
 # Miniprojekti
-Debian-palvelimen kovennus ansiblella
+Debian-palvelimen kovennus Ansiblella
 
 
 **Projekti koventaa tyhjän Debian 13 -palvelimen yhdellä Ansible-komennolla: palomuuri, brute force -suoja ja automaattiset tietoturvapäivitykset.**
 
 Lynisin tietoturvapisteet (Hardening index) nousivat tyhjällä koneella 63:sta 68:aan.
 
-<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/38d177e6-4931-4cea-9253-0e62415b0b48" />
+<img width="450" height="200" alt="image" src="https://github.com/user-attachments/assets/38d177e6-4931-4cea-9253-0e62415b0b48" />
 
 
-<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/1f73259c-d357-4c1f-9054-4c5e01910168" />
+<img width="450" height="200" alt="image" src="https://github.com/user-attachments/assets/1f73259c-d357-4c1f-9054-4c5e01910168" />
 
 
 ## Käyttöönotto
